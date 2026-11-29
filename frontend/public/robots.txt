@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /cart
+Disallow: /place-order
+Disallow: /orders
+Disallow: /login
