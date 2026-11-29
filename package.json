@@ -1,0 +1,15 @@
+{
+  "name": "columba-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Columba monorepo deployment entry point",
+  "workspaces": [
+    "backend"
+  ],
+  "engines": {
+    "node": ">=20 <25"
+  },
+  "scripts": {
+    "start": "npm --workspace backend run start"
+  }
+}
