@@ -7,7 +7,7 @@ import { ShopContext } from './shopContextInstance';
 const ShopContextProvider = (props) => {
   const currency = 'DT';
   const delivery_fee = 7;
-  const backendUrl = import.meta.env.BACKEND_URL;
+  const backendUrl = (import.meta.env.VITE_BACKEND_URL || 'https://columba.onrender.com').trim().replace(/\/+$/, '');
 
   const [search, setSearch] = useState('');
   const [showSearch, setShowSearch] = useState(false);
