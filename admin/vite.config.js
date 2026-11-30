@@ -7,5 +7,6 @@ export default defineConfig({
     react(),
     tailwindcss(),
   ],
-  server:{port:5174}
+  envPrefix: ['VITE_', 'BACKEND_'],
+  server: { port: 5174 },
 })
