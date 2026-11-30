@@ -1,3 +1,5 @@
 // Admin-wide constants — imported by pages and components
-export const backendUrl = import.meta.env.BACKEND_URL;
+const configuredBackendUrl = import.meta.env.VITE_BACKEND_URL || 'https://columba.onrender.com';
+
+export const backendUrl = configuredBackendUrl.trim().replace(/\/+$/, '');
 export const currency = 'DT';
